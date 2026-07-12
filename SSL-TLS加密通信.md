@@ -156,6 +156,6 @@ keytool -import -alias client -file client.cer -keystore serverStore.jks -storep
 
 ## 下一步
 
-- [高级特性：ChannelGroup 与流控](高级特性：ChannelGroup与流控.md) — 广播与流控
-- [心跳与断线重连](心跳与断线重连.md) — 连接保活机制
-- [AIO 编程指南](AIO编程指南.md) — AIO 模型详细说明
+- [高级特性：ChannelGroup 与流控](高级特性：ChannelGroup与流控) — 广播与流控
+- [心跳与断线重连](心跳与断线重连) — 连接保活机制
+- [AIO 编程指南](AIO编程指南) — AIO 模型详细说明

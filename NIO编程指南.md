@@ -148,6 +148,6 @@ public class NioServer {
 
 ## 下一步
 
-- [AIO 编程指南](AIO编程指南.md) — AIO 模型对比说明
-- [UDP 通信指南](UDP通信指南.md) — UDP 模式的使用
-- [SSL/TLS 加密通信](SSL-TLS加密通信.md) — NIO 场景下的 SSL 配置
+- [AIO 编程指南](AIO编程指南) — AIO 模型对比说明
+- [UDP 通信指南](UDP通信指南) — UDP 模式的使用
+- [SSL/TLS 加密通信](SSL-TLS加密通信) — NIO 场景下的 SSL 配置

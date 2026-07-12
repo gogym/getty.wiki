@@ -262,6 +262,6 @@ client.start(new ConnectHandler() {
 
 ## 下一步
 
-- [SSL/TLS 加密通信](SSL-TLS加密通信.md) — 加密传输
-- [心跳与断线重连](心跳与断线重连.md) — 连接保活
-- [高级特性：ChannelGroup 与流控](高级特性：ChannelGroup与流控.md) — 广播与流控
+- [SSL/TLS 加密通信](SSL-TLS加密通信) — 加密传输
+- [心跳与断线重连](心跳与断线重连) — 连接保活
+- [高级特性：ChannelGroup 与流控](高级特性：ChannelGroup与流控) — 广播与流控

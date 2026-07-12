@@ -16,18 +16,18 @@ Getty 同时支持 AIO（NIO2）和 NIO 两种 I/O 模型，设计借鉴 Netty�
 
 ## 文档目录
 
-- [快速开始](快速开始.md)
-- [架构概览](架构概览.md)
-- [核心概念：Channel 与 Pipeline](核心概念：Channel与Pipeline.md)
-- [配置参考：GettyConfig](配置参考：GettyConfig.md)
-- [AIO 编程指南](AIO编程指南.md)
-- [NIO 编程指南](NIO编程指南.md)
-- [UDP 通信指南](UDP通信指南.md)
-- [协议编解码：字符串与 HTTP](协议编解码：字符串与HTTP.md)
-- [协议编解码：WebSocket、MQTT 与 Protobuf](协议编解码：WebSocket与MQTT与Protobuf.md)
-- [SSL/TLS 加密通信](SSL-TLS加密通信.md)
-- [高级特性：ChannelGroup 与流控](高级特性：ChannelGroup与流控.md)
-- [心跳与断线重连](心跳与断线重连.md)
+- [快速开始](快速开始)
+- [架构概览](架构概览)
+- [核心概念：Channel 与 Pipeline](核心概念：Channel与Pipeline)
+- [配置参考：GettyConfig](配置参考：GettyConfig)
+- [AIO 编程指南](AIO编程指南)
+- [NIO 编程指南](NIO编程指南)
+- [UDP 通信指南](UDP通信指南)
+- [协议编解码：字符串与 HTTP](协议编解码：字符串与HTTP)
+- [协议编解码：WebSocket、MQTT 与 Protobuf](协议编解码：WebSocket与MQTT与Protobuf)
+- [SSL/TLS 加密通信](SSL-TLS加密通信)
+- [高级特性：ChannelGroup 与流控](高级特性：ChannelGroup与流控)
+- [心跳与断线重连](心跳与断线重连)
 
 ## 环境要求
 

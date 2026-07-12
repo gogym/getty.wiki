@@ -254,6 +254,6 @@ public class JsonEncoder extends ChannelHandlerAdapter {
 
 ## 下一步
 
-- [配置参考：GettyConfig](配置参考：GettyConfig.md) — 了解所有可配置项
-- [AIO 编程指南](AIO编程指南.md) — AIO 模型的详细使用说明
-- [NIO 编程指南](NIO编程指南.md) — NIO 模型的详细使用说明
+- [配置参考：GettyConfig](配置参考：GettyConfig) — 了解所有可配置项
+- [AIO 编程指南](AIO编程指南) — AIO 模型的详细使用说明
+- [NIO 编程指南](NIO编程指南) — NIO 模型的详细使用说明

@@ -156,6 +156,6 @@ public void channelRead0(AbstractSocketChannel ch, String msg) {
 
 ## 下一步
 
-- [心跳与断线重连](心跳与断线重连.md) — 连接保活机制
-- [SSL/TLS 加密通信](SSL-TLS加密通信.md) — 加密传输
-- [配置参考：GettyConfig](配置参考：GettyConfig.md) — 完整配置说明
+- [心跳与断线重连](心跳与断线重连) — 连接保活机制
+- [SSL/TLS 加密通信](SSL-TLS加密通信) — 加密传输
+- [配置参考：GettyConfig](配置参考：GettyConfig) — 完整配置说明

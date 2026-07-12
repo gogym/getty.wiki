@@ -186,6 +186,6 @@ public class AioServer {
 
 ## 下一步
 
-- [NIO 编程指南](NIO编程指南.md) — NIO 模型对比说明
-- [SSL/TLS 加密通信](SSL-TLS加密通信.md) — AIO 场景下的 SSL 配置
-- [心跳与断线重连](心跳与断线重连.md) — 连接保活机制
+- [NIO 编程指南](NIO编程指南) — NIO 模型对比说明
+- [SSL/TLS 加密通信](SSL-TLS加密通信) — AIO 场景下的 SSL 配置
+- [心跳与断线重连](心跳与断线重连) — 连接保活机制
