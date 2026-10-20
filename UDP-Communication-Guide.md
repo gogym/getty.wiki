@@ -2,7 +2,7 @@
 
 This page explains how to do UDP communication with Getty.
 
-[中文](../UDP通信指南) | **English**
+[中文](UDP通信指南) | **English**
 
 ## UDP Overview
 

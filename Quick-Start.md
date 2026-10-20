@@ -2,7 +2,7 @@
 
 This page shows how to quickly set up a Getty server and client to exchange basic messages.
 
-[中文](../快速开始) | **English**
+[中文](快速开始) | **English**
 
 ## 1. Add Dependencies
 

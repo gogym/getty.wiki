@@ -1,6 +1,6 @@
 # Getty Documentation (English)
 
-[中文](../Home) | **English**
+[中文](Home) | **English**
 
 Welcome to Getty — a high-performance networking framework based entirely on Java NIO/AIO implementations.
 

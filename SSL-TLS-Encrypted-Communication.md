@@ -2,7 +2,7 @@
 
 This page explains how to configure and use SSL/TLS encrypted communication in Getty.
 
-[中文](../SSL-TLS加密通信) | **English**
+[中文](SSL-TLS加密通信) | **English**
 
 ## Overview
 

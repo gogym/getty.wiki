@@ -2,7 +2,7 @@
 
 This page details how to program with Getty's NIO (non-blocking I/O) model.
 
-[中文](../NIO编程指南) | **English**
+[中文](NIO编程指南) | **English**
 
 ## NIO Model Overview
 

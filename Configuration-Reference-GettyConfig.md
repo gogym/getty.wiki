@@ -2,7 +2,7 @@
 
 `GettyConfig` is Getty's unified configuration class, shared by both clients and servers. This page lists all configurable options and their descriptions.
 
-[中文](../配置参考：GettyConfig) | **English**
+[中文](配置参考：GettyConfig) | **English**
 
 ## Basic Configuration
 

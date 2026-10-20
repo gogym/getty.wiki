@@ -2,7 +2,7 @@
 
 This page introduces how to use the string protocol and HTTP protocol codecs in Getty.
 
-[中文](../协议编解码：字符串与HTTP) | **English**
+[中文](协议编解码：字符串与HTTP) | **English**
 
 ## String Protocol
 

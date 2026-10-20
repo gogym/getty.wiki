@@ -2,7 +2,7 @@
 
 This page introduces Getty's heartbeat keep-alive and reconnection mechanisms.
 
-[中文](../心跳与断线重连) | **English**
+[中文](心跳与断线重连) | **English**
 
 ## Heartbeat Keep-Alive
 

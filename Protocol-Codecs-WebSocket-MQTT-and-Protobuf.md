@@ -2,7 +2,7 @@
 
 This page introduces how to use the WebSocket, MQTT and Protobuf protocols in Getty.
 
-[中文](../协议编解码：WebSocket与MQTT与Protobuf) | **English**
+[中文](协议编解码：WebSocket与MQTT与Protobuf) | **English**
 
 ## WebSocket
 

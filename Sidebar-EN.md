@@ -1,11 +1,11 @@
 # Getty Wiki (English)
 
-[中文](../_Sidebar) | **English**
+[中文](_Sidebar) | **English**
 
 ## Documentation Index
 
 ### Getting Started
-- [Home](Home)
+- [Home](Home-EN)
 - [Quick Start](Quick-Start)
 - [Architecture Overview](Architecture-Overview)
 

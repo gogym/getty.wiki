@@ -2,7 +2,7 @@
 
 This page introduces Getty's ChannelGroup (channel broadcast) and flow control (backpressure) mechanisms.
 
-[中文](../高级特性：ChannelGroup与流控) | **English**
+[中文](高级特性：ChannelGroup与流控) | **English**
 
 ## ChannelGroup
 

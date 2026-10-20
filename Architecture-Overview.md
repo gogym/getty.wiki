@@ -2,7 +2,7 @@
 
 This page introduces Getty's overall architecture to help you understand the responsibilities of each layer and how they collaborate.
 
-[中文](../架构概览) | **English**
+[中文](架构概览) | **English**
 
 ## Layered Architecture
 

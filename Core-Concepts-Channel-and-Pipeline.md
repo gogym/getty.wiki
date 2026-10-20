@@ -2,7 +2,7 @@
 
 This page details the two most central concepts in Getty: Channel and Pipeline (chain of responsibility).
 
-[中文](../核心概念：Channel与Pipeline) | **English**
+[中文](核心概念：Channel与Pipeline) | **English**
 
 ## Channel
 

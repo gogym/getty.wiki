@@ -2,7 +2,7 @@
 
 This page details how to program with Getty's AIO (asynchronous I/O) model.
 
-[中文](../AIO编程指南) | **English**
+[中文](AIO编程指南) | **English**
 
 ## AIO Model Overview
 
